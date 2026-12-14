@@ -3,53 +3,210 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fff8f7">
-    <meta name="description" content="A private little space for two, rooted in love, gratitude, and grace.">
-    <title>Amorcitos — little sweethearts</title>
-    <script type="module" crossorigin src="./assets/index-BGZxBOVQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-gRC2CqPW.css">
+    <meta name="theme-color" content="#fff7f6">
+    <meta name="description" content="Amorcitos is getting ready. A little space for love, gratitude, and grace is coming soon.">
+    <title>Coming soon — Amorcitos</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #39262a;
+        background: #fff7f6;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 12% 18%, rgba(245, 211, 203, .42), transparent 30rem),
+          radial-gradient(ellipse at 90% 82%, rgba(253, 232, 236, .8), transparent 34rem),
+          #fff7f6;
+      }
+
+      .page {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        padding: 38px 24px 24px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border-radius: 14px;
+        background: #b43b55;
+        box-shadow: 0 8px 20px rgba(142, 45, 67, .18);
+        color: white;
+        font-family: Georgia, serif;
+        font-size: 25px;
+      }
+
+      .brand-copy { display: grid; gap: 4px; line-height: 1; }
+      .brand-name { font-family: Georgia, "Times New Roman", serif; font-size: 22px; letter-spacing: -.7px; }
+      .brand-period { color: #e77b8e; }
+      .brand-copy small { color: #806c72; font-size: 9px; font-weight: 700; letter-spacing: 1.35px; text-transform: uppercase; }
+
+      main {
+        display: grid;
+        width: min(100%, 790px);
+        flex: 1;
+        align-content: center;
+        justify-items: center;
+        padding: 38px 0 45px;
+        text-align: center;
+      }
+
+      .artwork {
+        position: relative;
+        display: grid;
+        width: min(100%, 350px);
+        height: 248px;
+        place-items: center;
+        margin-bottom: 15px;
+      }
+
+      .art-halo {
+        position: absolute;
+        width: 220px;
+        height: 190px;
+        border-radius: 50%;
+        background: linear-gradient(145deg, rgba(253, 232, 236, .92), rgba(255, 240, 238, .28));
+        filter: blur(1px);
+      }
+
+      .artwork svg { position: relative; width: 100%; height: 100%; overflow: visible; }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        margin: 0 0 17px;
+        color: #9c495c;
+        font-size: 10px;
+        font-weight: 750;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before, .eyebrow::after {
+        width: 22px;
+        height: 1px;
+        background: #e8b3bd;
+        content: "";
+      }
+
+      h1 {
+        max-width: 680px;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(42px, 8vw, 72px);
+        font-weight: 400;
+        letter-spacing: -2.7px;
+        line-height: 1.04;
+      }
+
+      h1 span { color: #b43b55; font-style: italic; }
+
+      .intro {
+        max-width: 465px;
+        margin: 21px 0 0;
+        color: #806c72;
+        font-size: 15px;
+        line-height: 1.8;
+      }
+
+      .verse {
+        display: grid;
+        gap: 7px;
+        margin-top: 37px;
+        padding: 17px 26px;
+        border-top: 1px solid #efd9dd;
+        color: #72545c;
+      }
+
+      .verse q { font-family: Georgia, "Times New Roman", serif; font-size: 15px; font-style: italic; }
+      .verse cite { color: #9c6873; font-size: 9px; font-style: normal; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+
+      footer { color: #9a858a; font-size: 10px; letter-spacing: .4px; }
+
+      @media (max-width: 540px) {
+        .page { padding: 24px 20px 20px; }
+        main { padding: 24px 0 32px; }
+        .artwork { height: 208px; margin-bottom: 8px; }
+        .art-halo { width: 185px; height: 160px; }
+        .intro { font-size: 14px; }
+        .verse { margin-top: 29px; }
+        h1 { letter-spacing: -1.7px; }
+      }
+    </style>
   </head>
   <body>
-    <div class="app-shell">
-      <aside class="sidebar">
-        <a class="brand" href="#" aria-label="Amorcitos home">
-          <span class="brand-mark" aria-hidden="true">♡</span>
-          <span class="brand-copy"><span>amorcitos<span class="brand-period">.</span></span><small>little sweethearts</small></span>
-        </a>
-        <p class="sidebar-label">YOUR SPACE</p>
-        <nav class="main-nav" aria-label="Main navigation">
-          <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span> Our space</button>
-          <button class="nav-link" data-view="questions"><span class="nav-icon">♡</span> Get closer</button>
-          <button class="nav-link" data-view="moments"><span class="nav-icon">✳</span> Our moments</button>
-          <button class="nav-link" data-view="notes"><span class="nav-icon">✉</span> Little notes</button>
-        </nav>
-        <div class="sidebar-bottom">
-          <div class="privacy-note"><span class="privacy-dot"></span><span>A space just for<br>the two of you</span></div>
-          <button class="profile-button" data-view="profile">
-            <span class="avatar avatar-small">Y</span>
-            <span class="profile-label"><strong>You</strong><small>Your profile</small></span>
-            <span class="profile-more">···</span>
-          </button>
-        </div>
-      </aside>
+    <div class="page">
+      <a class="brand" href="/" aria-label="Amorcitos — little sweethearts">
+        <span class="brand-mark" aria-hidden="true">♡</span>
+        <span class="brand-copy">
+          <span class="brand-name">amorcitos<span class="brand-period">.</span></span>
+          <small>little sweethearts</small>
+        </span>
+      </a>
 
-      <main class="main-content">
-        <header class="topbar">
-          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">♡</span><span class="brand-copy"><span>amorcitos<span class="brand-period">.</span></span><small>little sweethearts</small></span></div>
-          <div class="topbar-right">
-            <span class="couple-status"><span class="status-dot"></span> Just the two of you</span>
-            <span class="avatar avatar-small partner-avatar" title="Your person">P</span>
-          </div>
-        </header>
-        <div id="view-root" class="view-root" aria-live="polite"></div>
+      <main>
+        <div class="artwork" aria-hidden="true">
+          <div class="art-halo"></div>
+          <svg viewBox="0 0 350 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="heart" x1="74" y1="50" x2="263" y2="205" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#E77B8E"/>
+                <stop offset="1" stop-color="#A8324D"/>
+              </linearGradient>
+              <filter id="shadow" x="55" y="33" width="240" height="222" filterUnits="userSpaceOnUse">
+                <feGaussianBlur stdDeviation="11"/>
+              </filter>
+            </defs>
+            <path d="M83 94C109 48 239 48 267 94" stroke="#E9B7C0" stroke-width="1.5" stroke-dasharray="3 7"/>
+            <circle cx="84" cy="94" r="3" fill="#D87788"/>
+            <circle cx="267" cy="94" r="3" fill="#D87788"/>
+            <path d="M66 54l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#E8B36F"/>
+            <path d="M284 55l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#E8B36F"/>
+            <path d="M175 58l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#D87788"/>
+            <path d="M84 139C71 126 57 115 57 98C57 81 78 76 89 91C100 76 121 81 121 98C121 115 107 126 94 139L89 144L84 139Z" fill="#F2B8C2"/>
+            <path d="M256 139C243 126 229 115 229 98C229 81 250 76 261 91C272 76 293 81 293 98C293 115 279 126 266 139L261 144L256 139Z" fill="#F2B8C2"/>
+            <path d="M168 205C144 182 111 157 111 126C111 94 149 83 175 110C201 83 239 94 239 126C239 157 206 182 182 205L175 212L168 205Z" fill="#843044" opacity=".2" filter="url(#shadow)"/>
+            <path d="M168 195C144 172 111 147 111 116C111 84 149 73 175 100C201 73 239 84 239 116C239 147 206 172 182 195L175 202L168 195Z" fill="url(#heart)"/>
+            <path d="M146 110C151 101 161 99 168 104" stroke="white" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+            <path d="M175 210v15M168 217h14" stroke="#E5B870" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <p class="eyebrow">A little something is growing</p>
+        <h1>Love is getting<br><span>ready to bloom.</span></h1>
+        <p class="intro">We’re making Amorcitos a thoughtful little space for you and your sweetheart. Our doors will open soon.</p>
+
+        <div class="verse">
+          <q>Above all, love each other deeply.</q>
+          <cite>1 Peter 4:8</cite>
+        </div>
       </main>
+
+      <footer>Made with love · Amorcitos</footer>
     </div>
-    <nav class="mobile-nav" aria-label="Mobile navigation">
-      <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span><small>Us</small></button>
-      <button class="nav-link" data-view="questions"><span class="nav-icon">♡</span><small>Closer</small></button>
-      <button class="nav-link" data-view="moments"><span class="nav-icon">✳</span><small>Moments</small></button>
-      <button class="nav-link" data-view="notes"><span class="nav-icon">✉</span><small>Notes</small></button>
-    </nav>
-    <div id="toast" class="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
